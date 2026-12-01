@@ -10,7 +10,9 @@
     "lint:fix": "eslint . --fix",
     "typecheck": "next typegen && tsc --noEmit",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "prepare": "husky",
+    "lint:staged": "lint-staged"
   },
   "dependencies": {
     "next": "16.4.6",
@@ -24,6 +26,8 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "eslint-config-prettier": "10.1.9",
+    "husky": "9.1.7",
+    "lint-staged": "17.6.3",
     "prettier": "3.10.1",
     "sass": "^1.108.2",
     "typescript": "^5"
