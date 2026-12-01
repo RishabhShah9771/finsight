@@ -1,0 +1,30 @@
+@mixin tokens {
+  color-scheme: light;
+
+  // Surfaces
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f1f5f9;
+
+  // Text
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+
+  // Brand
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-on-primary: #ffffff;
+
+  // Status
+  --color-success: #15803d;
+  --color-danger: #b91c1c;
+  --color-warning: #a16207;
+
+  // Border and accessibility
+  --color-border: #e2e8f0;
+  --color-focus: #2563eb;
+
+  // Shadows
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 5%);
+  --shadow-md: 0 4px 12px rgb(15 23 42 / 8%);
+}
