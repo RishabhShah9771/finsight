@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+storybook-static/
+package-lock.json
+next-env.d.ts
+*.tsbuildinfo
