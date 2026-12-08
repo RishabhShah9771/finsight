@@ -109,3 +109,164 @@ Engineering success will be evaluated through:
 - Secure handling of user-specific information.
 - Consistent and reusable component architecture.
 - Successful automated build and deployment workflows.
+
+## 8. Target Users and User Personas
+
+### 8.1 Target Audience
+
+FinSight is designed for individuals who want to understand, monitor, and manage their personal finances through a centralized digital platform.
+
+The primary target audience includes:
+
+- Working professionals who want to monitor income, expenses, and savings.
+- Freelancers who need to track irregular income and expenses.
+- Students who want to manage limited financial resources.
+- Budget-conscious individuals who want to monitor spending and establish financial goals.
+
+The application will accommodate users with different levels of financial and technical knowledge.
+
+### 8.2 User Persona 1 — Working Professional
+
+**Name:** Alex Morgan
+
+**Age:** 29
+
+**Occupation:** Software Professional
+
+**Technical Proficiency:** Intermediate
+
+#### Goals
+
+- Understand monthly income and expenses.
+- Monitor account balances.
+- Identify spending patterns.
+- Track monthly savings.
+
+#### Challenges
+
+- Financial information is spread across multiple accounts.
+- Difficulty identifying unnecessary expenses.
+- Limited time to review financial information manually.
+
+#### Application Requirements
+
+- Centralized financial dashboard.
+- Account balance overview.
+- Income and expense visualizations.
+- Recent transaction history.
+- Monthly financial comparisons.
+
+### 8.3 User Persona 2 — Freelancer
+
+**Name:** Sarah Mitchell
+
+**Age:** 32
+
+**Occupation:** Freelance Designer
+
+**Technical Proficiency:** Intermediate
+
+#### Goals
+
+- Monitor irregular income.
+- Organize and categorize expenses.
+- Compare financial performance across different months.
+- Maintain an organized transaction history.
+
+#### Challenges
+
+- Income varies from month to month.
+- Financial records require regular manual organization.
+- Difficulty understanding long-term financial trends.
+
+#### Application Requirements
+
+- Transaction management.
+- Income and expense categorization.
+- Custom date-range filtering.
+- Monthly financial reports.
+- Income and expense trend visualizations.
+
+### 8.4 User Persona 3 — Student
+
+**Name:** Daniel Brooks
+
+**Age:** 23
+
+**Occupation:** University Student
+
+**Technical Proficiency:** Basic
+
+#### Goals
+
+- Manage a limited monthly budget.
+- Monitor everyday spending.
+- Understand where money is being spent.
+
+#### Challenges
+
+- Limited experience with financial management applications.
+- Difficulty maintaining spending limits.
+- Complex financial interfaces can be overwhelming.
+
+#### Application Requirements
+
+- Simple and intuitive dashboard.
+- Category-based budget tracking.
+- Clear budget progress indicators.
+- Easy transaction creation.
+- Mobile-friendly user interface.
+
+### 8.5 User Persona 4 — Budget-Conscious Individual
+
+**Name:** Emily Carter
+
+**Age:** 38
+
+**Occupation:** Administrative Professional
+
+**Technical Proficiency:** Basic to Intermediate
+
+#### Goals
+
+- Monitor recurring household expenses.
+- Establish spending limits for different categories.
+- Identify spending patterns.
+- Review overall financial performance.
+
+#### Challenges
+
+- Difficulty organizing expenses across multiple categories.
+- Limited visibility into monthly spending trends.
+- Difficulty monitoring progress against budgets.
+
+#### Application Requirements
+
+- Category-based spending analytics.
+- Budget creation and management.
+- Budget threshold indicators.
+- Monthly financial summaries.
+- Interactive financial reports.
+
+### 8.6 Common User Needs
+
+Regardless of their background or financial experience, users expect FinSight to provide:
+
+- A clear and intuitive user interface.
+- Accurate and understandable financial information.
+- Secure access to their financial workspace.
+- Responsive layouts across different devices.
+- Accessible navigation and interactive elements.
+- Meaningful data visualizations.
+- Consistent and predictable application behavior.
+- Clear feedback when actions succeed or fail.
+
+### 8.7 User Persona Assumptions
+
+The personas defined in this document are fictional representations created to guide product design and development.
+
+They are not based on formal user research, interviews, or collected personal information.
+
+User personas represent different user needs and behaviors. They do not represent separate authentication roles or authorization permission levels.
+
+FinSight will initially focus on individual personal financial management rather than enterprise accounting or professional investment management.
