@@ -634,3 +634,19 @@ This section defines the proposed application information architecture and navig
 Detailed visual designs will be established during the UI/UX design phase.
 
 The technical implementation of routes, layouts, components, authentication, and authorization will be completed during their respective development phases.
+
+## 11. Functional Requirements Specification
+
+The detailed functional requirements of FinSight are maintained in a separate Functional Requirements Specification document.
+
+Refer to the [Functional Requirements Specification](./functional-requirements.md) for:
+
+- Module-specific functional requirements.
+- Unique functional requirement identifiers.
+- Expected application behavior.
+- Financial data synchronization requirements.
+- Shared user experience requirements.
+- Demonstration data requirements.
+- Functional requirement dependencies.
+
+Functional requirement identifiers will be used throughout product design, application development, acceptance criteria, and automated testing to maintain requirements traceability.
