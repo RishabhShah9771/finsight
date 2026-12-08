@@ -424,3 +424,213 @@ Any proposed feature must be evaluated based on:
 - Testing and maintenance requirements.
 
 Feature priorities may be revised through documented product decisions as the application evolves.
+
+## 10. Application Modules and Navigation Structure
+
+### 10.1 Application Overview
+
+FinSight will be organized into independent functional modules within a single responsive web application.
+
+The application will follow a feature-oriented architecture, allowing functionality to remain organized, maintainable, reusable, and independently testable.
+
+Each module will have clearly defined responsibilities and navigation entry points.
+
+### 10.2 Public Application Pages
+
+Public pages will be accessible without authentication.
+
+| Page         | Route       | Purpose                                                  |
+| ------------ | ----------- | -------------------------------------------------------- |
+| Landing Page | `/`         | Introduce FinSight and provide access to authentication. |
+| Login        | `/login`    | Allow existing users to securely access their workspace. |
+| Registration | `/register` | Allow new users to create an account.                    |
+
+Authenticated users accessing login or registration pages should be redirected to the dashboard.
+
+### 10.3 Protected Application Pages
+
+Protected pages will require a valid authenticated session.
+
+| Module              | Route                           | Purpose                                                        |
+| ------------------- | ------------------------------- | -------------------------------------------------------------- |
+| Dashboard           | `/dashboard`                    | Provide a consolidated financial overview.                     |
+| Accounts            | `/accounts`                     | Manage fictional financial accounts.                           |
+| Account Details     | `/accounts/[accountId]`         | Display individual account information and related activity.   |
+| Transactions        | `/transactions`                 | Manage, categorize, search, and filter financial transactions. |
+| Transaction Details | `/transactions/[transactionId]` | Display individual transaction information.                    |
+| Analytics           | `/analytics`                    | Present financial trends and spending insights.                |
+| Budgets             | `/budgets`                      | Create and monitor category-based spending limits.             |
+| Reports             | `/reports`                      | Present financial summaries and reports.                       |
+| Settings            | `/settings`                     | Manage supported user preferences and application settings.    |
+
+### 10.4 Module Responsibilities
+
+#### Authentication Module
+
+- User registration.
+- User login and logout.
+- Secure session management.
+- Authentication-related validation and feedback.
+- Protection of authenticated application pages.
+
+#### Dashboard Module
+
+- Consolidated account balance overview.
+- Income and expense summaries.
+- Net cash flow information.
+- Recent transaction activity.
+- Financial trend visualizations.
+- Budget progress overview.
+
+#### Accounts Module
+
+- Display financial accounts.
+- Create fictional financial accounts.
+- Update account information.
+- Manage account status.
+- Display individual account balances and related activity.
+
+#### Transactions Module
+
+- Display transaction history.
+- Create, update, and delete transactions.
+- Categorize financial transactions.
+- Search and filter transactions.
+- Display individual transaction details.
+
+#### Analytics Module
+
+- Analyze income and expense trends.
+- Display category-based spending information.
+- Present interactive financial visualizations.
+- Support financial analysis for selected date ranges.
+
+#### Budgets Module
+
+- Create category-based budgets.
+- Update and delete budgets.
+- Calculate spending against budget limits.
+- Display budget progress and exceeded-budget indicators.
+
+#### Reports Module
+
+- Generate financial summaries.
+- Display income and expense reports.
+- Display category-based spending reports.
+- Support reporting for selected financial periods.
+
+#### Settings Module
+
+- Display supported user account information.
+- Manage application preferences.
+- Manage light and dark theme preferences.
+- Provide access to account-related actions supported by the application.
+
+### 10.5 Application Navigation
+
+The primary authenticated navigation will contain:
+
+1. Dashboard
+2. Accounts
+3. Transactions
+4. Analytics
+5. Budgets
+6. Reports
+7. Settings
+
+Logout will be accessible through the authenticated application interface.
+
+Navigation items will use consistent labels and icons. The active navigation item will be visually identifiable.
+
+### 10.6 Shared Application Layout
+
+Authenticated pages will use a consistent shared application layout containing:
+
+- Application branding.
+- Primary navigation.
+- Application header.
+- Current page heading.
+- Theme selection controls.
+- User account controls.
+- Main content area.
+
+Public authentication pages will use a separate layout appropriate for unauthenticated users.
+
+### 10.7 Responsive Navigation
+
+Navigation will adapt to different screen sizes.
+
+#### Desktop
+
+- Persistent sidebar navigation.
+- Shared application header.
+- Main content area with sufficient space for financial information.
+
+#### Tablet
+
+- Collapsible sidebar navigation.
+- Responsive content layouts.
+- Accessible navigation controls.
+
+#### Mobile
+
+- Collapsible navigation drawer.
+- Touch-friendly interactive elements.
+- Responsive content sections.
+- Accessible controls for opening and closing navigation.
+
+### 10.8 Route Access Rules
+
+- Public pages must be accessible without authentication.
+- Protected pages must require a valid authenticated session.
+- Unauthenticated users requesting protected pages must be redirected to the login page.
+- Successfully authenticated users will be directed to the dashboard or an authorized destination.
+- Users must not access financial resources belonging to another user.
+- Authentication and authorization must be enforced on the server.
+- Client-side navigation restrictions must not be treated as a sufficient security mechanism.
+
+### 10.9 URL State and Navigation Persistence
+
+Suitable non-sensitive filters and pagination values may be represented through URL query parameters.
+
+For example:
+
+`/transactions?type=expense&page=2`
+
+This approach allows users to retain applicable filter selections when navigating, refreshing, or sharing a page URL.
+
+Sensitive information must not be included in URL parameters.
+
+Accessing a protected URL will always require authentication and appropriate authorization.
+
+### 10.10 Navigation and Page States
+
+The application must provide appropriate feedback for the following conditions:
+
+- Page or data loading.
+- No available data.
+- Unauthorized access.
+- Resource not found.
+- Unexpected application errors.
+- Successful user actions.
+
+Navigation and page states must remain consistent across the application.
+
+### 10.11 Navigation Accessibility
+
+Application navigation must support:
+
+- Keyboard navigation.
+- Visible focus indicators.
+- Semantic navigation landmarks.
+- Descriptive navigation labels.
+- Accessible navigation drawer controls.
+- Clear indication of the current page.
+
+### 10.12 Implementation Boundaries
+
+This section defines the proposed application information architecture and navigation requirements.
+
+Detailed visual designs will be established during the UI/UX design phase.
+
+The technical implementation of routes, layouts, components, authentication, and authorization will be completed during their respective development phases.
