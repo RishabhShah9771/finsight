@@ -4,7 +4,7 @@
 
 **Product:** FinSight
 
-**Document Version:** 1.0 (Draft)
+**Document Version:** 1.0
 
 **Related Documents:**
 
