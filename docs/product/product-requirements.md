@@ -650,3 +650,39 @@ Refer to the [Functional Requirements Specification](./functional-requirements.m
 - Functional requirement dependencies.
 
 Functional requirement identifiers will be used throughout product design, application development, acceptance criteria, and automated testing to maintain requirements traceability.
+
+## 12. User Journeys and Workflows
+
+The expected user journeys and application workflows are maintained in a separate document.
+
+Refer to [User Journeys and Workflows](./user-journeys.md) for:
+
+- User registration and authentication workflows.
+- First-time user experience.
+- Sample data initialization.
+- Financial account management.
+- Transaction management.
+- Dashboard and analytics exploration.
+- Budget creation and monitoring.
+- Financial reporting.
+- Application preferences.
+- Alternative scenarios and expected outcomes.
+
+These workflows will guide UI/UX design, application implementation, and end-to-end testing.
+
+## 13. User Stories and Acceptance Criteria
+
+FinSight's product requirements are translated into development-ready user stories and measurable acceptance criteria.
+
+Refer to [User Stories and Acceptance Criteria](./user-stories.md) for:
+
+- Module-specific user stories.
+- Unique user story identifiers.
+- Associated functional requirement identifiers.
+- Given-When-Then acceptance criteria.
+- Successful and unsuccessful application scenarios.
+- Financial calculation verification scenarios.
+- Optional enhancement priorities.
+- Definition of Done.
+
+User stories and acceptance criteria will guide development planning, implementation, code reviews, and automated testing.
