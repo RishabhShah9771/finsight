@@ -730,3 +730,30 @@ Refer to the [Non-Functional Requirements Specification](./non-functional-requir
 These requirements will guide architectural decisions, application development, quality assurance, performance optimization, and production deployment.
 
 Mandatory requirements and engineering targets must be evaluated before the application is considered ready for release.
+
+## 16. Security, Privacy and Access Requirements
+
+FinSight will follow defined security, privacy, authentication, and authorization requirements to protect user information and maintain financial data integrity.
+
+Refer to the [Security, Privacy and Access Requirements](./security-requirements.md) document for:
+
+- Authentication architecture and policies.
+- Password security requirements.
+- Secure session management.
+- Protected application routes.
+- Resource ownership and authorization.
+- REST and GraphQL API security.
+- Authentication and API rate limiting.
+- Web application vulnerability prevention.
+- Database security and integrity.
+- Privacy and personal information handling.
+- Environment variables and secrets management.
+- Security logging and incident handling.
+- Security verification requirements.
+- Security release criteria.
+
+Security requirements must be considered throughout application architecture, implementation, testing, and deployment.
+
+Client-side restrictions must not replace server-side authentication, authorization, input validation, or database integrity controls.
+
+Mandatory security requirements must be verified before public release.
