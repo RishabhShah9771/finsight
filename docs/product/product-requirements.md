@@ -686,3 +686,24 @@ Refer to [User Stories and Acceptance Criteria](./user-stories.md) for:
 - Definition of Done.
 
 User stories and acceptance criteria will guide development planning, implementation, code reviews, and automated testing.
+
+## 14. Financial Business Rules and Calculations
+
+FinSight will follow standardized financial business rules to ensure accurate, consistent, and reliable financial information.
+
+Refer to [Financial Business Rules and Calculations](./business-rules.md) for:
+
+- Currency and monetary representation.
+- Monetary precision and validation limits.
+- Financial account balance calculations.
+- Transaction processing rules.
+- Financial category restrictions.
+- Date ranges and reporting periods.
+- Dashboard and analytics calculations.
+- Budget utilization and status thresholds.
+- Financial reporting rules.
+- Data integrity and synchronization.
+- Demonstration data requirements.
+- Financial calculation verification examples.
+
+These rules will guide database design, shared calculation utilities, API implementation, application behavior, and automated financial verification tests.
