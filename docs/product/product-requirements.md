@@ -786,3 +786,36 @@ Validation must be enforced at appropriate client-side, server-side, business lo
 Failed, rejected, or uncertain financial operations must be handled safely without introducing inaccurate or inconsistent financial information.
 
 These requirements will guide application implementation, API development, database constraints, and automated testing.
+
+## 18. Requirements Traceability and Testing Strategy
+
+FinSight will maintain requirements traceability throughout product design, application development, quality assurance, and production deployment.
+
+Refer to the [Requirements Traceability and Testing Strategy](./requirements-traceability.md) document for:
+
+- Requirement identification standards.
+- Requirements lifecycle and verification status.
+- Functional requirements traceability matrix.
+- Planned test group catalog.
+- Financial business rule traceability.
+- Non-functional requirement verification.
+- Security requirement traceability.
+- Validation and edge case verification.
+- Supplemental verification scenarios.
+- Detailed test case structure.
+- Financial calculation test scenarios.
+- Unit, component, integration, and end-to-end testing strategy.
+- Accessibility, performance, and security testing.
+- Test data management.
+- Test coverage and quality targets.
+- Continuous integration testing strategy.
+- Test execution and verification evidence.
+- Defect management and regression testing.
+- Requirements change management.
+- MVP release verification criteria.
+
+All mandatory requirements must be implemented and verified before the application is considered ready for release.
+
+Requirements traceability must remain consistent with the implemented application, associated tests, and documented product decisions.
+
+Documented requirements and planned test cases must not be represented as successfully verified functionality until appropriate implementation and verification have been completed.
