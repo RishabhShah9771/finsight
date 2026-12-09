@@ -757,3 +757,32 @@ Security requirements must be considered throughout application architecture, im
 Client-side restrictions must not replace server-side authentication, authorization, input validation, or database integrity controls.
 
 Mandatory security requirements must be verified before public release.
+
+## 17. Edge Cases, Validation and Error Handling
+
+FinSight will follow standardized validation, error handling, concurrency, and recovery requirements to ensure reliable and financially accurate application behavior.
+
+Refer to [Edge Cases, Validation and Error Handling](./validation-and-error-handling.md) for:
+
+- General validation requirements.
+- Authentication input validation.
+- Financial account validation.
+- Transaction validation.
+- Budget validation.
+- Search, filtering, and pagination restrictions.
+- Monetary boundary conditions.
+- Financial date and reporting edge cases.
+- Concurrent operation requirements.
+- Duplicate submission prevention.
+- Financial mutation idempotency.
+- Error classifications and response structures.
+- Accessible validation and operational feedback.
+- Network failure and application recovery.
+- Application error message catalog.
+- Edge case verification scenarios.
+
+Validation must be enforced at appropriate client-side, server-side, business logic, and database layers.
+
+Failed, rejected, or uncertain financial operations must be handled safely without introducing inaccurate or inconsistent financial information.
+
+These requirements will guide application implementation, API development, database constraints, and automated testing.
