@@ -707,3 +707,26 @@ Refer to [Financial Business Rules and Calculations](./business-rules.md) for:
 - Financial calculation verification examples.
 
 These rules will guide database design, shared calculation utilities, API implementation, application behavior, and automated financial verification tests.
+
+## 15. Non-Functional Requirements
+
+FinSight will follow defined application quality standards and measurable engineering targets.
+
+Refer to the [Non-Functional Requirements Specification](./non-functional-requirements.md) for:
+
+- Performance requirements and Core Web Vitals targets.
+- Accessibility and WCAG 2.2 Level AA requirements.
+- Scalability and dataset benchmarks.
+- Reliability and financial data integrity.
+- Security and privacy quality requirements.
+- Maintainability and architectural standards.
+- Browser and device compatibility.
+- Automated testing and coverage requirements.
+- Observability and error reporting.
+- Deployment and environment management.
+- Performance benchmark methodology.
+- MVP quality release criteria.
+
+These requirements will guide architectural decisions, application development, quality assurance, performance optimization, and production deployment.
+
+Mandatory requirements and engineering targets must be evaluated before the application is considered ready for release.
